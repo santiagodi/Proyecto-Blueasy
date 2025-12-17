@@ -407,18 +407,15 @@ footer {
         padding: 0 40px;
     }
 
-    /* HERO */
     .texto p {
         font-size: 24px;
     }
 
-    /* BODY 2 */
     .body2 {
         grid-template-columns: 1fr 1fr;
         padding: 60px 40px;
     }
 
-    /* BODY 3 */
     .body3 {
         padding: 80px 40px;
     }
@@ -427,28 +424,23 @@ footer {
         grid-template-columns: 1fr 1fr;
     }
 
-    /* BODY 4 */
     .body4 {
         padding: 80px 40px;
         gap: 40px;
     }
 
-    /* BODY 5 */
     .body5 {
         padding: 60px 40px;
     }
 
-    /* BODY 6 */
     .body6 {
         padding: 80px 40px;
     }
 
-    /* BODY 7 */
     .body7 {
         padding: 80px 40px;
     }
 
-    /* BODY 8 */
     .body8 {
         padding: 80px 40px;
     }
@@ -460,7 +452,6 @@ footer {
 
 @media (max-width: 480px) {
 
-    /* NAV */
     nav {
         flex-direction: column;
         height: auto;
@@ -474,7 +465,6 @@ footer {
         gap: 15px;
     }
 
-    /* HERO */
     .texto {
         margin-top: 120px;
     }
@@ -484,13 +474,11 @@ footer {
         padding: 10px 15px;
     }
 
-    /* BODY 2 */
     .body2 {
         grid-template-columns: 1fr;
         padding: 40px 20px;
     }
 
-    /* BODY 3 */
     .body3 {
         padding: 60px 20px;
     }
@@ -510,7 +498,6 @@ footer {
         grid-template-columns: 1fr;
     }
 
-    /* BODY 4 */
     .body4 {
         grid-template-columns: 1fr;
         padding: 60px 20px;
@@ -520,23 +507,19 @@ footer {
         justify-content: center;
     }
 
-    /* BODY 5 */
     .body5 {
         padding: 40px 20px;
     }
 
-    /* BODY 6 */
     .body6 {
         grid-template-columns: 1fr;
         padding: 60px 20px;
     }
 
-    /* BODY 7 */
     .body7 {
         padding: 60px 20px;
     }
 
-    /* BODY 8 */
     .body8 {
         padding: 60px 20px;
     }
@@ -550,7 +533,6 @@ footer {
         grid-template-columns: 1fr;
     }
 
-    /* FOOTER */
     footer {
         flex-direction: column;
         gap: 20px;
